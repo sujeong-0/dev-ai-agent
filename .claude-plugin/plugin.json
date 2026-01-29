@@ -1,0 +1,8 @@
+{
+  "name": "dev-agents",
+  "description": "개발 워크플로우를 위한 전문 에이전트 모음 - 코드 리뷰, 도메인 감시, 마이그레이션, 문서화",
+  "author": {
+    "name": "Ellie",
+    "email": "ellie@bubulab.team"
+  }
+}
